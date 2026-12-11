@@ -1,0 +1,74 @@
+/pick_task_manager:
+  ros__parameters:
+    approach_along_gripper_axis: true
+    approach_distance: 0.08
+    approach_vector_base:
+    - 1.0
+    - 0.0
+    - 0.0
+    base_frame: base_link
+    blend_radius: 0
+    clear_target_on_failure: false
+    clear_target_on_success: true
+    driver_ns: /rm_json_bridge
+    dry_run: false
+    enable_twist: false
+    flange_adapter_length_m: 0.01
+    grasp_offset_base:
+    - 0.0
+    - 0.0
+    - 0.0
+    gripper_length_to_tip_m: 0.158
+    gripper_pick_force: 150
+    gripper_pick_speed: 150
+    gripper_release_speed: 300
+    gripper_tip_rpy_rad:
+    - 2.555
+    - -0.397
+    - 3.048
+    home_joint_deg:
+    - -0.267
+    - -26.516
+    - 101.196
+    - -159.288
+    - -98.282
+    - 210.182
+    home_joint_tolerance_deg: 1.0
+    home_speed: 8
+    max_robot_end_tf_age: 1.0
+    motion_position_tolerance_m: 0.005
+    motion_verify_timeout: 20.0
+    movej_p_speed: 8
+    movel_speed: 5
+    release_on_failure: false
+    retreat_distance: 0.08
+    return_home_on_failure: false
+    robot_end_frame: robot_end
+    service_call_timeout: 90.0
+    sleep_after_grip: 0.5
+    sleep_after_release: 0.5
+    sleep_after_twist: 0.2
+    start_on_target: false
+    stop_after_grasp: false
+    target_point_topic: /apple/target_point
+    target_pose_topic: /apple/target_pose
+    target_timeout: 2.0
+    target_use_latest_tf: true
+    transform_timeout: 0.5
+    twist_delta_deg: 0.0
+    twist_joint_index: 5
+    twist_max_deg: 360.0
+    twist_min_deg: -360.0
+    twist_speed: 5
+    use_current_gripper_orientation: true
+    use_sim_time: false
+    use_tf: true
+    wait_for_driver: true
+    workspace_max:
+    - 0.8
+    - 0.5
+    - 0.8
+    workspace_min:
+    - 0.05
+    - -0.5
+    - 0.02

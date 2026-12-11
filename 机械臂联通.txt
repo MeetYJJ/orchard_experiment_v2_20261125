@@ -1,0 +1,13 @@
+for i in /sys/class/net/*; do
+    echo "$(basename $i): $(cat $i/carrier 2>/dev/null)"
+done
+
+sudo ip addr flush dev eth1
+sudo ip addr add 192.168.1.100/24 dev eth1
+sudo ip link set eth1 up
+
+sudo ip route del 192.168.1.18 2>/dev/null
+
+sudo ip route add 192.168.1.18/32 dev eth1
+
+ping 192.168.1.18

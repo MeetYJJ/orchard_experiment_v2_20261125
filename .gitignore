@@ -1,0 +1,29 @@
+# ROS2 generated files
+/build/
+/install/
+/log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+
+# ROS2 generated directories at any depth
+build/
+install/
+log/
+
+# Sensitive local configuration
+/配置机械臂IP
